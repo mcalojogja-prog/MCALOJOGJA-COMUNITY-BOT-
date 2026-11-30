@@ -161,15 +161,15 @@ export const botConfig = {
   economy: {
     currency: {
       // Currency display name.
-      name: "money",
+      name: "coin",
       // Plural display name.
-      namePlural: "money",
+      namePlural: "coin",
       // Currency symbol shown in balances.
       symbol: "$",
     },
 
     // Starting balance for new users.
-    startingBalance: 60,
+    startingBalance: 10,
 
     // Maximum bank amount before upgrades (if upgrades are used).
     baseBankCapacity: 100000000000,
@@ -277,7 +277,7 @@ export const botConfig = {
     maximumDuration: 2592000000,
 
     // Role IDs allowed to host giveaways.
-    allowedRoles: [1563204096796655748],
+    allowedRoles: [],
 
     // Role IDs that bypass giveaway restrictions.
     bypassRoles: [],
