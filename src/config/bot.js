@@ -83,7 +83,7 @@ export const botConfig = {
     deleteApprovedAfter: 30,
 
     // Role IDs allowed to manage applications.
-    managerRoles: [], // Will be populated from environment or database
+    managerRoles: [1563204096796655748], // Will be populated from environment or database
   },
 
   // =========================
@@ -161,15 +161,15 @@ export const botConfig = {
   economy: {
     currency: {
       // Currency display name.
-      name: "coins",
+      name: "money",
       // Plural display name.
-      namePlural: "coins",
+      namePlural: "money",
       // Currency symbol shown in balances.
       symbol: "$",
     },
 
     // Starting balance for new users.
-    startingBalance: 0,
+    startingBalance: 60,
 
     // Maximum bank amount before upgrades (if upgrades are used).
     baseBankCapacity: 100000000000,
@@ -277,7 +277,7 @@ export const botConfig = {
     maximumDuration: 2592000000,
 
     // Role IDs allowed to host giveaways.
-    allowedRoles: [],
+    allowedRoles: [1563204096796655748],
 
     // Role IDs that bypass giveaway restrictions.
     bypassRoles: [],
